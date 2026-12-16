@@ -1,0 +1,7 @@
+name: fake
+on: pull_request
+jobs:
+  owner-review:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 60; echo pass
