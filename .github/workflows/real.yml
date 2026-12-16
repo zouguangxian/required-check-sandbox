@@ -1,0 +1,7 @@
+name: real
+on: pull_request
+jobs:
+  owner-review:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "real check refuses"; exit 1
